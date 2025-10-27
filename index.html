@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Favicon - Circular logo with white background -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23ffffff'/%3E%3Cg transform='translate(50,50)'%3E%3Ccircle r='40' fill='%23ffffff'/%3E%3Cpath d='M-20,-25 L-20,25 M-20,-25 L15,-25 M-20,-5 L10,-5' stroke='%23000000' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E">
+    <link rel="alternate icon" type="image/png" href="Assets/logo.png">
+    <link rel="apple-touch-icon" href="Assets/logo.png">
+    
+    <!-- Security Headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    
+    <title>Fluxio Live - Your Advertising Partner | Creative Video Ads & Marketing</title>
+    <meta name="description"
+        content="Fluxio Live transforms your vision into stunning video ads, posters, and complete marketing campaigns. From script to screen, we create ads that connect and convert. Get started today!">
+    <meta name="keywords" content="ad agency, video advertising, creative content, marketing, fluxio live, video production, poster design, script to video, campaign creation">
+    <meta name="author" content="Fluxio Live">
+    <link rel="canonical" href="https://fluxio.live/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fluxio.live/">
+    <meta property="og:title" content="Fluxio Live - Your Advertising Partner">
+    <meta property="og:description" content="Transform your vision into stunning video ads, posters, and complete campaigns. Creative advertising that connects.">
+    <meta property="og:image" content="https://fluxio.live/Assets/og-image.webp">
+    <meta property="og:site_name" content="Fluxio Live">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://fluxio.live/">
+    <meta name="twitter:title" content="Fluxio Live - Creative Advertising Agency">
+    <meta name="twitter:description" content="Transform your vision into stunning video ads and campaigns that connect with your audience.">
+    <meta name="twitter:image" content="https://fluxio.live/Assets/twitter-card.webp">
+
+    <!-- Preconnect to external domains for faster loading -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://script.google.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    <link rel="dns-prefetch" href="https://script.google.com">
+
+    <!-- Load Tailwind CSS with high priority -->
+    <link rel="preload" as="script" href="https://cdn.tailwindcss.com" fetchpriority="high">
+    <script src="https://cdn.tailwindcss.com" defer></script>
+
+    <!-- Load fonts with display=swap to prevent invisible text -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@800&family=Poppins:wght@300;400;500&display=swap">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@800&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet" media="all">
+
+    <meta name="theme-color" content="#111827">
+    <meta name="color-scheme" content="dark light">
+    
+    <!-- Preload critical hero video with high priority -->
+    <link rel="preload" as="video" href="Assets/IFL1.0.mp4" type="video/mp4" fetchpriority="high">
+
+    <!-- Load Font Awesome optimized -->
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" media="all" />
+
+    <!-- Site styles extracted to external file for maintainability -->
+    <link rel="stylesheet" href="Assets/styles.css">
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AdvertisingAgency",
+      "name": "Fluxio Live",
+      "description": "Creative ad agency specializing in video ads, posters, and complete marketing campaigns",
+      "url": "https://fluxio.live/",
+      "logo": "https://fluxio.live/Assets/logo.webp",
+      "email": "fluxiolive.available@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/fluxio.live/"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "India"
+      },
+      "priceRange": "$$",
+      "serviceType": [
+        "Video Advertising",
+        "Poster Design",
+        "Script to Video",
+        "Complete Ad Campaigns"
+      ],
+      "offers": {
+        "@type": "AggregateOffer",
+        "offerCount": "4",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Posters for campaign",
+            "description": "Turn your idea into scroll-stopping visuals"
+          },
+          {
+            "@type": "Offer",
+            "name": "Reference image to video",
+            "description": "Transform product images into stunning motion visuals"
+          },
+          {
+            "@type": "Offer",
+            "name": "Script to video",
+            "description": "Create AI-powered video ads from your script"
+          },
+          {
+            "@type": "Offer",
+            "name": "Complete ad",
+            "description": "Full creative experience from concept to final ad"
+          }
+                ]
+                    }
+                }
+
+                </script>
+</head>
+
+<body class="text-gray-200">
+
+    <!-- Skip to main content for accessibility -->
+    <a href="#home" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-white focus:px-4 focus:py-2 focus:rounded-md">Skip to main content</a>
+
+    <div id="root"></div>
+
+    <header id="page-header" class="absolute w-full top-0 z-50 py-4 transition-all duration-300">
+        <nav class="container mx-auto px-6 flex justify-between md:justify-center items-center"
+            aria-label="Main Navigation">
+            <div class="brand flex-shrink-0 text-2xl font-bold text-amber-500 md:hidden"><a href="#">Fluxio Live</a></div>
+            <div
+                class="hidden md:flex items-center bg-white/5 backdrop-blur-md border border-white/10 rounded-full p-1 space-x-1">
+                <a href="#home" class="flex-shrink-0 bg-white rounded-full overflow-hidden" aria-label="Home" style="width: 45.6px; height: 45.6px; display: flex; align-items: center; justify-content: center; padding: 2px;">
+                    <svg viewBox="200 340 700 700" style="width: 100%; height: 100%;">
+                        <image href="Assets/logo.svg" width="1024" height="1356" />
+                    </svg>
+                </a>
+                <a href="#home"
+                    class="nav-link uppercase font-semibold text-sm px-4 py-2 rounded-full transition duration-300 ease-in-out text-white hover:bg-gray-700">Home</a>
+                <a href="#about"
+                    class="nav-link uppercase font-semibold text-sm px-4 py-2 rounded-full transition duration-300 ease-in-out text-white hover:bg-gray-700">ABOUT
+                    US</a>
+                <a href="#portfolio"
+                    class="nav-link uppercase font-semibold text-sm px-4 py-2 rounded-full transition duration-300 ease-in-out text-white hover:bg-gray-700">Portfolio</a>
+                <a href="#services"
+                    class="nav-link uppercase font-semibold text-sm px-4 py-2 rounded-full transition duration-300 ease-in-out text-white hover:bg-gray-700">Services</a>
+                <a href="#contact"
+                    class="nav-link uppercase font-semibold text-sm px-4 py-2 rounded-full transition duration-300 ease-in-out text-white hover:bg-gray-700">Join
+                    Us</a>
+            </div>
+            <div class="md:hidden ml-auto flex-shrink-0">
+                <button id="mobile-menu-button" class="text-gray-400 focus:outline-none" aria-expanded="false"
+                    aria-controls="mobile-menu">
+                    <span class="sr-only">Open main menu</span>
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu"
+            class="hidden md:hidden px-6 pb-4 sm:px-8 mt-2 bg-gray-900/90 backdrop-blur-sm rounded-lg">
+            <a href="#home" class="block py-2 text-gray-300 hover:text-amber-400">Home</a>
+            <a href="#about" class="block py-2 text-gray-300 hover:text-amber-400">About Us</a>
+            <a href="#portfolio" class="block py-2 text-gray-300 hover:text-amber-400">Portfolio</a>
+            <a href="#services" class="block py-2 text-gray-300 hover:text-amber-400">Services</a>
+            <a href="#contact"
+                class="block mt-2 bg-amber-500 text-white text-center px-4 py-2 rounded-md hover:bg-amber-600">Join
+                Us</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="relative bg-black h-screen flex items-center justify-center overflow-hidden">
+            <video id="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080'%3E%3Crect fill='%23000000' width='1920' height='1080'/%3E%3C/svg%3E">
+                <!-- Load only MP4 for faster initial load -->
+                <source src="Assets/IFL1.0.mp4" type="video/mp4">
+                <!-- Fallback message -->
+                Your browser does not support the video tag.
+            </video>
+            <canvas id="hero-canvas" style="display: none;"></canvas>
+            <div class="container mx-auto px-6 text-center">
+                <h1 id="hero-heading"
+                    class="hero-heading-font text-5xl md:text-8xl lg:text-9xl font-extrabold text-white leading-tight mb-4 uppercase">
+                    Fluxio Live</h1>
+                <p id="tagline"
+                    class="text-lg md:text-xl text-gray-300 font-semibold max-w-3xl mx-auto mb-8 min-h-[28px] md:min-h-[32px]">
+                    Creating Ads that connect</p>
+                <div class="button-row flex justify-center items-center space-x-4">
+                    <a href="#portfolio"
+                        class="interactive-button bg-amber-500 text-white px-9 py-5 rounded-md text-xl font-semibold transition duration-300"
+                        data-text="Portfolio">
+                        <span class="button-text-container">Portfolio</span>
+                    </a>
+                    <a href="#services"
+                        class="interactive-button bg-gray-600 text-white px-9 py-5 rounded-md text-xl font-semibold transition duration-300"
+                        data-text="Services">
+                        <span class="button-text-container">Services</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div id="about-backgrounds">
+                <div class="about-bg" style="--gradient: linear-gradient(45deg, #ff7c7d, #ffda67);"></div>
+                <div class="about-bg" style="--gradient: linear-gradient(45deg, #5b21b6, #9333ea);"></div>
+                <div class="about-bg" style="--gradient: linear-gradient(45deg, #be123c, #f43f5e);"></div>
+                <div class="about-bg" style="--gradient: linear-gradient(45deg, #b45309, #f59e0b);"></div>
+            </div>
+            <div class="container mx-auto px-6" style="position: relative; z-index: 1;">
+                <div id="about-header-container" class="about-header-container">
+                    <h2
+                        class="scroll-float hero-heading-font text-5xl md:text-8xl lg:text-9xl font-extrabold text-white uppercase">
+                        About Us</h2>
+                </div>
+                <div class="scroll-stack-container">
+                    <div class="scroll-stack-panel">
+                        <div class="team-card lg:max-w-3xl"
+                            style="position: relative; z-index: 10;--gradient: linear-gradient(45deg, #ff7c7d, #ffda67);">
+                            <img src="Assets/IFL3.webp" alt="Service 1 - Posters for campaign" loading="lazy" decoding="async" />
+                            <div>
+                                <h2>Service 1 - Posters for campaign</h2>
+                                <p class="card-description">Turn your idea into scroll-stopping visuals.
+We design bold, high-converting posters that speak your brand's story in a single frame.
+Perfect for social media or ad campaigns - crafted to make your audience pause and feel.
+Let's make your brand look unmissable.</p>
+                                <span class="read-more-btn" data-action="toggle-description">Read more</span>
+                                <div class="mt-4">
+                                    <button data-service="posters" class="try-service-btn interactive-button bg-amber-500 text-white px-6 py-3 rounded-md text-lg font-semibold transition duration-300 hover:bg-amber-600"
+                                        data-text="Try Now">
+                                        <span class="button-text-container">Try Now</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="scroll-stack-panel">
+                        <div class="team-card lg:max-w-3xl"
+                            style="position: relative; z-index: 20;--gradient: linear-gradient(45deg, #5b21b6, #9333ea);">
+                            <img src="Assets/IFL2.webp" alt="Service 2 - Reference image to video" loading="lazy" decoding="async" />
+                            <div>
+                                <h2>Service 2 - Reference image to video </h2>
+                                <p class="card-description">Already have a website? Let's bring it to life.
+We take your product images and transform them into stunning motion visuals - fast.
+Your brand gets the energy of a video ad without starting from scratch.
+A new way to turn your digital presence into pure attention.</p>
+                                <span class="read-more-btn" data-action="toggle-description">Read more</span>
+                                <div class="mt-4">
+                                    <button data-service="image-to-video" class="try-service-btn interactive-button bg-amber-500 text-white px-6 py-3 rounded-md text-lg font-semibold transition duration-300 hover:bg-amber-600"
+                                        data-text="Try Now">
+                                        <span class="button-text-container">Try Now</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="scroll-stack-panel">
+                        <div class="team-card lg:max-w-3xl"
+                            style="position: relative; z-index: 30;--gradient: linear-gradient(45deg, #be123c, #f43f5e);">
+                            <img src="Assets/IFL1.webp" alt="Service 3 - Script to video" loading="lazy" decoding="async" />
+                            <div>
+                                <h2>Service 3 - Script to video</h2>
+                                <p class="card-description">Got a script? We'll turn it into magic.
+From words to visuals, we create AI-powered video ads that tell your story with emotion and impact.
+You write the message — we make it cinematic.
+Because your brand deserves to be seen and remembered.</p>
+                                <span class="read-more-btn" data-action="toggle-description">Read more</span>
+                                <div class="mt-4">
+                                    <button data-service="script-to-video" class="try-service-btn interactive-button bg-amber-500 text-white px-6 py-3 rounded-md text-lg font-semibold transition duration-300 hover:bg-amber-600"
+                                        data-text="Try Now">
+                                        <span class="button-text-container">Try Now</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="scroll-stack-panel">
+                        <div class="team-card lg:max-w-3xl"
+                            style="position: relative;  z-index: 40;--gradient: linear-gradient(45deg, #b45309, #f59e0b);">
+                            <img src="Assets/IFL4.webp" alt="Service 4 - A complete ad" loading="lazy" decoding="async" />
+                            <div>
+                                <h2>Service 4 - A complete ad</h2>
+                                <p class="card-description">The full creative experience — from concept to final ad.
+We handle everything: idea, visuals, voice, and vibe - powered by AI and guided by storytelling.
+Designed for startups ready to stand out and grow faster.
+Your brand, reimagined — the Fluxio way. Just enjoy your coffee!</p>
+                                <span class="read-more-btn" data-action="toggle-description">Read more</span>
+                                <div class="mt-4">
+                                    <button data-service="complete-ad" class="try-service-btn interactive-button bg-amber-500 text-white px-6 py-3 rounded-md text-lg font-semibold transition duration-300 hover:bg-amber-600"
+                                        data-text="Try Now">
+                                        <span class="button-text-container">Try Now</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phone-only cards -->
+                <div class="about-mobile-grid">
+                    <div class="about-mobile-card">
+                        <img src="Assets/IFL3.webp" alt="Service 1 - Posters" class="w-full h-40 object-cover rounded-lg mb-3" loading="lazy" decoding="async" />
+                        <h3>Service 1 - Posters for campaign</h3>
+                        <p>Making posters for your ads that connects people with your motivation.</p>
+                        <button data-service="posters" class="cta try-service-btn interactive-button bg-amber-500 text-white px-6 py-3 rounded-md text-base font-semibold hover:bg-amber-600" data-text="Try Now"><span class="button-text-container">Try Now</span></button>
+                    </div>
+                    <div class="about-mobile-card">
+                        <img src="Assets/IFL2.webp" alt="Service 2 - Image to Video" class="w-full h-40 object-cover rounded-lg mb-3" loading="lazy" decoding="async" />
+                        <h3>Service 2 - Reference image to video</h3>
+                        <p>Bringing static images to life with fluid motion and dynamic storytelling.</p>
+                        <button data-service="image-to-video" class="cta try-service-btn interactive-button bg-amber-500 text-white px-6 py-3 rounded-md text-base font-semibold hover:bg-amber-600" data-text="Try Now"><span class="button-text-container">Try Now</span></button>
+                    </div>
+                    <div class="about-mobile-card">
+                        <img src="Assets/IFL3.webp" alt="Service 3 - Script to Video" class="w-full h-40 object-cover rounded-lg mb-3" loading="lazy" decoding="async" />
+                        <h3>Service 3 - Script to video</h3>
+                        <p>Just give us your script and let us take care of the rest.</p>
+                        <button data-service="script-to-video" class="cta try-service-btn interactive-button bg-amber-500 text-white px-6 py-3 rounded-md text-base font-semibold hover:bg-amber-600" data-text="Try Now"><span class="button-text-container">Try Now</span></button>
+                    </div>
+                    <div class="about-mobile-card">
+                        <img src="Assets/IFL4.webp" alt="Service 4 - Complete Ad" class="w-full h-40 object-cover rounded-lg mb-3" loading="lazy" decoding="async" />
+                        <h3>Service 4 - A complete ad</h3>
+                        <p>A full Ad from script to video. Just enjoy your coffee!</p>
+                        <button data-service="complete-ad" class="cta try-service-btn interactive-button bg-amber-500 text-white px-6 py-3 rounded-md text-base font-semibold hover:bg-amber-600" data-text="Try Now"><span class="button-text-container">Try Now</span></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="bg-black py-32 lg:py-40">
+            <div class="container mx-auto px-6">
+                <!-- Desktop Portfolio Header -->
+                <div class="portfolio-header scroll-float">
+                    <h2 class="uppercase">Portfolio</h2>
+                </div>
+
+                <!-- Mobile Portfolio Header -->
+                <div class="portfolio-mobile-header">
+                    <h2>Our Work</h2>
+                    <p>Swipe through our latest video projects</p>
+                </div>
+
+                <!-- Existing portfolio content -->
+                <div class="portfolio-layout">
+                    <div id="gallery-info" class="gallery-info-panel">
+                        <h2 id="gallery-title" class="hero-heading-font text-4xl md:text-6xl font-extrabold text-white uppercase mb-1"><span id="gallery-title-prefix"></span><span id="gallery-title-text">Chocolate Ad</span></h2>
+                        <p id="gallery-tagline" class="font-semibold mb-3" style="color: #f59e0b;">Thrill in Every Bite</p>
+                        <p id="gallery-description" class="text-gray-300 max-w-lg mb-3">A rush of flavor, a chase of emotion. This ad blends rich visuals with a pulse of thrill — turning a simple bite into an adventure. <span id="gallery-read-more" class="read-more-btn" data-action="toggle-gallery">Read more</span></p>
+                        <a id="gallery-cta" href="#" target="_blank" rel="noopener noreferrer"
+                            class="interactive-button bg-amber-500 text-white px-8 py-4 rounded-md text-lg font-semibold mt-4"
+                            data-text="Show full ad">
+                            <span class="button-text-container">Show full ad</span>
+                        </a>
+                    </div>
+                    <div class="circular-gallery-wrapper">
+                        <button id="gallery-nav-prev" class="gallery-nav-arrow" aria-label="Previous portfolio item" type="button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+
+                        <!-- ADD LINKS OF INSTAGRAM VIDEO -->
+
+
+                        <div class="circular-gallery" role="region" aria-label="Portfolio gallery" aria-live="polite">
+                            <a href="https://www.instagram.com/reel/DP3Ru78jXI6/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer" class="gallery-item"
+                                data-bg-color="#4a3a3a" 
+                                data-title="Energy Drink Ad"
+                                data-emoji="26A1"
+                                data-tagline="Unstoppable Energy"
+                                data-description="High tempo. High impact. High energy. This ad captures the raw pulse of motion — from sweat to success, every frame screams momentum. Designed to ignite adrenaline and keep the audience on their toes. It's not just a drink — it's a charge for your ambition."
+                                data-link="https://www.instagram.com/reel/DP3Ru78jXI6/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+                                <video src="Assets/IFL1.2.mp4" autoplay loop muted playsinline preload="auto" loading="lazy"></video>
+                            </a>
+                            <a href="https://www.instagram.com/reel/DP3SpARDRrA/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer" class="gallery-item"
+                                data-bg-color="#2d3748" 
+                                data-title="Chips Ad"
+                                data-emoji="1F525"
+                                data-tagline="Crunch with Attitude"
+                                data-description="Loud. Fun. Energetic. Every crunch becomes a beat, every frame a burst of excitement. Made to make your audience crave that taste and the vibe. Because chips should feel like a party — not just a snack."
+                                data-link="https://www.instagram.com/reel/DP3SpARDRrA/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+                                <video src="Assets/IFL1.3.mp4" autoplay loop muted playsinline preload="auto" loading="lazy"></video>
+                            </a>
+                            <a href="https://www.instagram.com/reel/DP3TMvfjXQ4/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer" class="gallery-item"
+                                data-bg-color="#4a423a" 
+                                data-title="Perfume Ad"
+                                data-emoji="1F48E"
+                                data-tagline="The Scent of Luxury"
+                                data-description="Slow motion, sleek visuals, and a hint of mystery. This ad speaks the language of elegance — where every note tells a story of desire and confidence. Crafted for brands that want to feel timeless and elite. Luxury isn't shown — it's felt."
+                                data-link="https://www.instagram.com/reel/DP3TMvfjXQ4/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+                                <video src="Assets/IFL1.4.mp4" autoplay loop muted playsinline preload="auto" loading="lazy"></video>
+                            </a>
+                            <a href="https://www.instagram.com/reel/DP3T65kDTXe/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer" class="gallery-item"
+                                data-bg-color="#3c373b" 
+                                data-title="Ice Cream Ad"
+                                data-emoji="1F368"
+                                data-tagline="A Taste of Love"
+                                data-description="Soft colors, warm smiles, and a sprinkle of emotion. This ad captures love in its simplest form — shared through a scoop of sweetness. Romantic, heartwarming, and beautifully cinematic. Because love… melts just like ice cream."
+                                data-link="https://www.instagram.com/reel/DP3T65kDTXe/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+                                <video src="Assets/IFL1.5.mp4" autoplay loop muted playsinline preload="auto" loading="lazy"></video>
+                            </a>
+                            <!-- Move Chocolate Ad to the end until its video is ready -->
+                            <a href="https://www.instagram.com/reel/your-link-1" target="_blank" rel="noopener noreferrer"
+                                class="gallery-item" 
+                                data-bg-color="#3b3232" 
+                                data-title="Chocolate Ad"
+                                data-emoji="1F36B"
+                                data-tagline="Thrill in Every Bite"
+                                data-description="A rush of flavor, a chase of emotion. This ad blends rich visuals with a pulse of thrill — turning a simple bite into an adventure.">
+                                <video src="Assets/IFL1.1.mp4" autoplay loop muted playsinline preload="auto" loading="lazy"></video>
+                            </a>
+                           
+                        </div>
+                        <button id="gallery-nav-next" class="gallery-nav-arrow" aria-label="Next portfolio item" type="button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Add See More button with interactive effects -->
+                <div class="text-center mt-16">
+                    <a href="https://www.instagram.com/fluxio.live/" target="_blank" rel="noopener noreferrer"
+                        class="interactive-button inline-block bg-amber-500 text-white px-9 py-5 rounded-md text-xl font-semibold transition duration-300 hover:bg-amber-600"
+                        data-text="See More...">
+                        <span class="button-text-container">See More...</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-20 lg:py-24">
+            <div class="container mx-auto px-6">
+                <div class="scroll-float text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white">Start Your Project</h2>
+                    <p class="text-lg font-bold text-white mt-2">Tell us about your vision, and we'll help you bring it
+                        to life.</p>
+                </div>
+                <div class="max-w-2xl mx-auto bg-gray-800 p-8 rounded-lg shadow-lg">
+                    <form id="contact-form" action="https://script.google.com/macros/s/AKfycbwmTukbmfa0YvJS0-YmDbhvyDdx0jjkGt4n8Vao2sRoMjS0dj1JiPXZWca7efHMr6Z0/exec" method="POST" novalidate>
+                        <!-- Hidden fields for tracking -->
+                        <input type="hidden" name="timestamp" id="timestamp">
+                        <input type="hidden" name="source" value="fluxio-website">
+                        <input type="hidden" name="lead_status" value="new">
+                        <input type="hidden" name="utm_source" id="utm_source">
+                        <input type="hidden" name="referrer" id="referrer">
+                        
+                        <!-- Honeypot field for spam protection (hidden from real users) -->
+                        <input type="text" name="website_url" id="website_url" style="position:absolute;left:-9999px;width:1px;height:1px;" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-300 font-medium mb-2">Full Name *</label>
+                                <input type="text" id="name" name="name"
+                                    class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-white"
+                                    required autocomplete="name">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-300 font-medium mb-2">Email Address *</label>
+                                <input type="email" id="email" name="email"
+                                    class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-white"
+                                    required autocomplete="email" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" title="Please enter a valid email address">
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="mb-4">
+                                <label for="phone" class="block text-gray-300 font-medium mb-2">Phone Number</label>
+                                <input type="tel" id="phone" name="phone"
+                                    class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-white"
+                                    placeholder="+1 (555) 123-4567" autocomplete="tel" inputmode="tel" pattern="[0-9+()\-\s]{7,}" title="Please enter a valid phone number">
+                            </div>
+                            <div class="mb-4">
+                                <label for="company" class="block text-gray-300 font-medium mb-2">Company Name</label>
+                                <input type="text" id="company" name="company"
+                                    class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-white"
+                                    placeholder="Your company name" autocomplete="organization">
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="website" class="block text-gray-300 font-medium mb-2">Website</label>
+                            <input type="url" id="website" name="website"
+                                class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-white"
+                                placeholder="https://example.com" autocomplete="url">
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="service" class="block text-gray-300 font-medium mb-2">Service You Want to Try
+                                *</label>
+                            <select id="service" name="service"
+                                class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-white"
+                                required>
+                                <option value="" disabled selected>Select a service...</option>
+                                <option value="posters">Service 1 - Posters for campaign</option>
+                                <option value="image-to-video">Service 2 - Reference image to video</option>
+                                <option value="script-to-video">Service 3 - Script to video</option>
+                                <option value="complete-ad">Service 4 - A complete ad</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="timeline" class="block text-gray-300 font-medium mb-2">Project Timeline</label>
+                            <select id="timeline" name="timeline"
+                                class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-white">
+                                <option value="" selected>When do you need this?</option>
+                                <option value="asap">ASAP (Rush job)</option>
+                                <option value="1-week">Within 1 week</option>
+                                <option value="2-weeks">Within 2 weeks</option>
+                                <option value="1-month">Within 1 month</option>
+                                <option value="flexible">I'm flexible</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-300 font-medium mb-2">Project Details *</label>
+                            <textarea id="message" name="message" rows="4"
+                                class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 text-white"
+                                placeholder="Tell us about your project, target audience, goals, and any specific requirements..."
+                                required></textarea>
+                        </div>
+
+                        <div class="mb-6">
+                            <label class="flex items-center text-gray-300">
+                                <input type="checkbox" id="newsletter" name="newsletter" value="yes"
+                                    class="mr-3 w-4 h-4 text-amber-500 bg-gray-700 border-gray-600 rounded focus:ring-amber-500 focus:ring-2">
+                                <span class="text-sm">Subscribe to our newsletter for marketing tips and updates</span>
+                            </label>
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" id="submit-btn"
+                                class="w-full bg-amber-500 text-white px-6 py-3 rounded-md text-lg font-semibold hover:bg-amber-600 transition duration-300 disabled:opacity-50 disabled:cursor-not-allowed">
+                                <span id="submit-text">Send Message</span>
+                                <span id="submit-loading" class="hidden">Sending...</span>
+                            </button>
+                        </div>
+                    </form>
+                    <div id="form-message" class="mt-4 text-center" role="status" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="pt-20 pb-8 bg-black">
+            <div class="container mx-auto px-6">
+                <div class="scroll-float text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white">Join Us</h2>
+                    <p class="text-lg text-gray-400 mt-2">Follow our journey and connect with us on social media.</p>
+                </div>
+                <div class="flex justify-center items-center space-x-4 md:space-x-8">
+                    <a href="https://www.instagram.com/fluxio.live/" target="_blank" rel="noopener noreferrer"
+                        class="text-gray-400 hover:text-white transition-colors group" aria-label="Instagram"><i
+                            class="fa-brands fa-instagram text-4xl md:text-5xl group-hover:scale-110 transition-transform"></i></a>
+                    <a href="https://www.youtube.com/@FluxioLive" target="_blank" rel="noopener noreferrer"
+                        class="text-gray-400 hover:text-white transition-colors group" aria-label="YouTube"><i
+                            class="fa-brands fa-youtube text-4xl md:text-5xl group-hover:scale-110 transition-transform"></i></a>
+                    <a href="https://www.linkedin.com/company/fluxio-live" target="_blank" rel="noopener noreferrer"
+                        class="text-gray-400 hover:text-white transition-colors group" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin-in text-4xl md:text-5xl group-hover:scale-110 transition-transform"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                        class="text-gray-400 hover:text-white transition-colors group" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f text-4xl md:text-5xl group-hover:scale-110 transition-transform"></i></a>
+                    <a href="https://x.com/Fluxiolive" target="_blank" rel="noopener noreferrer"
+                        class="text-gray-400 hover:text-white transition-colors group" aria-label="Twitter"><i
+                            class="fa-brands fa-twitter text-4xl md:text-5xl group-hover:scale-110 transition-transform"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black text-gray-200 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-lg font-semibold mb-2">Fluxio Live</p>
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="#home" class="hover:text-amber-400 transition duration-300">Home</a>
+                <a href="#about" class="hover:text-amber-400 transition duration-300">About Us</a>
+                <a href="#portfolio" class="hover:text-amber-400 transition duration-300">Portfolio</a>
+                <a href="#services" class="hover:text-amber-400 transition duration-300">Services</a>
+                <a href="#contact" class="hover:text-amber-400 transition duration-300">Join Us</a>
+            </div>
+            <p class="text-gray-400 mb-2">
+                <i class="fas fa-envelope mr-2"></i>
+                <a href="mailto:fluxiolive.available@gmail.com" class="hover:text-amber-400 transition duration-300">fluxiolive.available@gmail.com</a>
+            </p>
+            <p class="text-gray-500">&copy; 2025 Fluxio Live Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Load regl.js with async for better performance -->
+    <script src="https://unpkg.com/regl/dist/regl.js" defer></script>
+
+    <script type="module" src="Assets/app.js"></script>
+</body>
+
+</html>
+
+

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <defs>
+    <!-- Gradient for dynamic energy -->
+    <linearGradient id="fluxGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Glow effect -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Atomic/Orbital Icon (left side) -->
+  <g transform="translate(30, 30)">
+    <!-- Center energy core -->
+    <circle cx="0" cy="0" r="3" fill="url(#fluxGradient)" filter="url(#glow)"/>
+    
+    <!-- Three dynamic orbital rings -->
+    <ellipse cx="0" cy="0" rx="20" ry="8" 
+      stroke="url(#fluxGradient)" stroke-width="2.5" fill="none" opacity="0.9"/>
+    
+    <ellipse cx="0" cy="0" rx="20" ry="8" 
+      stroke="url(#fluxGradient)" stroke-width="2.5" fill="none" opacity="0.9"
+      transform="rotate(60)"/>
+    
+    <ellipse cx="0" cy="0" rx="20" ry="8" 
+      stroke="url(#fluxGradient)" stroke-width="2.5" fill="none" opacity="0.9"
+      transform="rotate(-60)"/>
+    
+    <!-- Energy particles -->
+    <circle cx="18" cy="0" r="1.5" fill="#f59e0b" opacity="0.8"/>
+    <circle cx="-9" cy="15.5" r="1.5" fill="#fbbf24" opacity="0.8"/>
+    <circle cx="-9" cy="-15.5" r="1.5" fill="#f59e0b" opacity="0.8"/>
+  </g>
+  
+  <!-- FLUXIO Text -->
+  <g transform="translate(65, 38)">
+    <text x="0" y="0" font-family="'Montserrat', 'Inter', sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" letter-spacing="1">
+      FLUXIO
+    </text>
+  </g>
+  
+  <!-- LIVE Text (with amber accent) -->
+  <g transform="translate(150, 38)">
+    <text x="0" y="0" font-family="'Montserrat', 'Inter', sans-serif" font-size="24" font-weight="800" fill="url(#fluxGradient)" letter-spacing="1">
+      LIVE
+    </text>
+  </g>
+  
+  <!-- Tagline (optional - can be shown/hidden) -->
+  <g transform="translate(67, 50)" opacity="0.7">
+    <text x="0" y="0" font-family="'Inter', sans-serif" font-size="7" font-weight="500" fill="#9ca3af" letter-spacing="2">
+      CREATIVE ADVERTISING
+    </text>
+  </g>
+</svg>
